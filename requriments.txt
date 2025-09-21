@@ -1,0 +1,12 @@
+streamlit
+numpy
+pickle
+scikit-learn
+pandas
+matplotlib>
+seaborn
+scipy>=1.7.0
+
+
+
+
